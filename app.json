@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "City Discovery",
+    "slug": "city-discovery-premium",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.citydiscovery.raipur",
+      "adaptiveIcon": {
+        "backgroundColor": "#F5F0E8"
+      }
+    },
+    "plugins": [],
+    "splash": {
+      "backgroundColor": "#F5F0E8",
+      "resizeMode": "contain"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4b404e8c-dff4-4b3c-b769-01a04198a204"
+      }
+    }
+  }
+}
